@@ -1,0 +1,5 @@
+scheduler,R,input_file_frames,input_file_bytes,decoded_frames,BER,FER,throughput_Mbps,log_file
+OTAC,4,962,128831040,435,0.000285,0.0552,4.313,equalwork_OTAC_R4.log
+GR,4,2267,303596640,435,0.000309,0.0782,1.464,equalwork_GR_R4.log
+OTAC,8,962,128831040,435,0.000285,0.0552,5.759,equalwork_OTAC_R8.log
+GR,8,4008,536751360,436,0.00028,0.0688,0.578,equalwork_GR_R8.log

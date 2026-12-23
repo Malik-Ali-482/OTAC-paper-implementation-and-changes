@@ -1,0 +1,23 @@
+=== Gate 1: Toy Example (Fig. 1, Section 2.1) ===
+R=3 DP  : P=4.0000 R'=3 |s|=(2,1,2) r=(1,1,1)
+R=3 DP+ : P=4.0000 R'=3 |s|=(2,1,2) r=(1,1,1)
+R=3 OTAC: P=4.0000 R'=3 |s|=(2,1,2) r=(1,1,1)
+R=6 DP  : P=3.0000 R'=5 |s|=(1,1,2,1) r=(1,1,2,1)
+R=6 DP+ : P=3.0000 R'=5 |s|=(1,1,2,1) r=(1,1,2,1)
+R=6 OTAC: P=3.0000 R'=5 |s|=(1,1,2,1) r=(1,1,2,1)
+
+=== Gate 2: DVB-S2 Chain (Table 1, Fig. 2) ===
+OTAC  (R=18): P=4861.0000 R'=18 |s|=(4,1,5,7,2) r=(1,1,1,14,1)
+DP    (R=18): P=4861.0000 R'=18 |s|=(4,1,5,7,2) r=(1,1,1,14,1)
+RPTm  (R=18): P=8687.6875 R'=18 |s|=(1,1,1,1,1,1,1,1,2,8,1) r=(1,1,1,1,1,1,1,1,1,8,1)
+RBm   (R=25): P=4861.0000 R'=25 |s|=(4,1,2,6,4,2) r=(1,1,1,1,20,1)
+Nicol (R=18): P=34183.9000 R'=4 |s|=(15,1,1,2) r=(1,1,1,1)
+
+=== Gate 3: Differential Oracle Test (OTAC vs DP vs DP+) ===
+Passed all 1500 differential test chains (100% OTAC == DP == DP+ match, all baselines valid)!
+
+=== Gate 4: 5000 Random Differential Chains ===
+Passed all 5000 random chains with DP == DP+ == OTAC.
+
+=== Gate 5: Explicit Scheduler Edge Cases ===
+Passed stateful-over-period, R>N, and tiny-positive-weight cases.

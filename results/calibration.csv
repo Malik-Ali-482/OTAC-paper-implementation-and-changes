@@ -1,0 +1,2 @@
+physical_cores,logical_cores,ns_per_iter,ht_slowdown_alpha,stage_overhead_us,rep_overhead_us
+4,8,4.4065,1.3738,0.187201,2.17513
